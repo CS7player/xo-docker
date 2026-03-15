@@ -1,1 +1,47 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+    --color-background: #000;
+    --color-green: rgb(100, 200, 100);
+    --color-border: rgb(200, 100, 200);
+    --color-red: rgb(200, 100, 100);
+}
+
+
+@font-face {
+    font-family: "dot-font";
+    src: url("../public/fonts/bots-fonts.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "jetbrains";
+    src: url("../public/fonts/jetbrains.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "shadow";
+    src: url("../public/fonts/shadow.ttf") format("truetype");
+}
+
+.dot-font {
+    font-family: "dot-font";
+}
+
+.jetbrains {
+    font-family: "jetbrains";
+}
+
+.shadow {
+    font-family: "shadow";
+}
+
+body {
+    margin: 0rem;
+    padding: 0rem;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--color-background);
+    color: var(--color-green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

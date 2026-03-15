@@ -1,0 +1,29 @@
+<div class="score-card">
+    <div class="p-4">
+        <div class="card">
+            <p>Player 01</p><span>{{p1_score}}</span>
+        </div>
+        <div class="card">
+            <p>Draw</p><span>{{draw_score}}</span>
+        </div>
+        <div class="card">
+            <p>Player 02</p><span>{{p2_score}}</span>
+        </div>
+    </div>
+</div>
+
+<div class="board">
+    <p class="shadow">Active : <span class="jetbrains">{{active_player}}</span></p>
+    <div class="grid-matrix">
+        @for(row of board_value;track $index;let row_index= $index){
+        @for(cell of row;track $index;let col_index= $index){
+        <div class="cell" [class.flip]="cell!=''" (click)="onCardClick(row_index,col_index)">
+            <i class="fa-solid fa-lg" [ngClass]="cell"></i>
+        </div>
+        }
+        }
+    </div>
+    <button class="btn" (click)="resetGame()">
+        <i class="fa-solid fa-arrow-rotate-left"></i>Reset
+    </button>
+</div>

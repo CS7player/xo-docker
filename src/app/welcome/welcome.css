@@ -1,0 +1,50 @@
+.welcome-card {
+    width: 60vw;
+    height: 80vh;
+    min-height: 17rem;
+    min-width: 22rem;
+    border-radius: 1rem;
+    border: 0.7rem solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 2.5rem;
+    animation: fadeIn 2s;
+}
+
+.dialog-1{animation:fadeIn 4.2s}
+.dialog-2{animation:fadeIn 6.4s}
+.dialog-3{animation:fadeIn 8.6s}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.btn {
+    font-size: 1.7rem;
+    font-family: "jetbrains";
+    padding: 0.4rem 1rem 0.4rem 1rem;
+    border-radius: 0.7rem;
+    border: 0.2rem solid var(--color-green);
+    animation: blinking 4s ease infinite;
+}
+
+@keyframes blinking {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(0.7);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

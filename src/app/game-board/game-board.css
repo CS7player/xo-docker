@@ -1,0 +1,90 @@
+.score-card {
+    width: 100vw;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.p-4 {
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    background-color: rgb(150, 150, 150);
+    border-radius: 1.4rem;
+    display: flex;
+    flex-direction: row;
+    column-gap: 1rem;
+    color: var(--color-background);
+    font-size: 1.5rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    p {
+        font-family: "shadow";
+        font-weight: 900;
+        margin: 0rem;
+    }
+
+    span {
+        font-family: "jetbrains";
+        font-size: 2rem;
+    }
+}
+
+.board {
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    font-size: 1.7rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-matrix {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.cell {
+    width: 4rem;
+    height: 4rem;
+    background-color: #fff;
+    border-radius: 0.7rem;
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flip {
+    animation: flipRotate 1s ease;
+}
+
+@keyframes flipRotate {
+    0% {
+        transform: rotateY(0deg);
+    }
+
+    50% {
+        transform: rotateY(180deg);
+    }
+
+    100% {
+        transform: rotateY(0deg);
+    }
+}
+
+.btn {
+    font-size: 1rem;
+    font-family: "shadow";
+    padding: 0.4rem 1rem 0.4rem 1rem;
+    border-radius: 0.7rem;
+    border: 0.2rem solid var(--color-green);
+}
